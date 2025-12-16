@@ -1,0 +1,90 @@
+@media screen and (max-width: 479px) {
+
+	/* content */
+	.content .form_control_50 {
+		width: 100%;
+	}
+
+	/* home */
+	.banner_slider:after {
+		display: none;
+	}
+
+	/* para mim */
+	.confira_topo_links a {
+	    width: 100%;
+	    margin: 0 0 20px 0;
+	}
+
+	/* kids */
+	.content .subpage_bot_repeater_box p {
+	    font-size: 12px;
+	    line-height: 16px;
+	}
+
+		.content .subpage_bot_repeater_box p strong {
+		    font-size: 16px;
+		    line-height: 20px;
+		}
+
+	.content .page_form_left h2 {
+	    font-size: 26px;
+	    line-height: 30px;
+	}
+
+	/* adults */
+	.subpage_bot_list_box {
+	    padding: 8px 10px;
+	    font-size: 12px;
+	    line-height: 16px;
+	}
+
+	/* para empresas */
+	.geral_page_box {
+		padding: 25px 20px;
+	}
+
+	.parent_dif_box {
+		width: 100%;
+	}
+
+	.parent_confira_left {
+	    width: 100%;
+	    margin: 0 auto;
+	}
+
+	.parent_confira_right {
+	    width: 100%;
+	    max-width: 100%;
+	    padding: 20px 0 0 0;
+	    text-align: center;
+	}
+
+	/* empresas ingles */
+	.subpage_geral_bot_box_txt {
+	    font-size: 16px;
+	    line-height: 30px;
+	}
+
+	/* sobre */
+	.sobre_diferencial_box {
+	    width: calc(100% - 20px);
+	}
+
+	/* unidades */
+	.unidades_bg {
+	    height: 325px;
+	}
+
+	/* faq */
+	.faq_tambem_links a {
+	    width: 100%;
+	    margin: 10px 0 0 0;
+	}
+
+	/* footer */
+	.footer_box {
+		width: 100%;
+	}
+
+}

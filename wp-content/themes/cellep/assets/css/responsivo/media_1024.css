@@ -1,0 +1,257 @@
+@media screen and (max-width: 1024px) {
+
+	/* content */
+	.content h1 {
+	    font-size: 30px;
+	    line-height: 40px;
+	}
+
+	.btn_primario,
+	.btn_secundario,
+	.btn_terciario,
+	.btn_white,
+	.btn_transparent_white {
+		padding: 12px 25px;
+	}
+
+	/* home */
+	.banner_slider {
+	    height: 370px !important;
+	    text-align: center;
+	}
+
+		.banner_in {
+			max-width: 100%;
+		}
+
+			.content .banner_in h2 {
+				font-size: 30px;
+				line-height: 40px;
+			}
+
+	.home_sobre_in {
+		width: 100%;
+	}
+
+		.home_sobre_txt {
+		    width: 100%;
+		    max-width: 100%;
+		    margin: 0 0 50px 0;
+		    text-align: center;
+		}
+
+		.home_sobre_blocos {
+		    width: 100%;
+		    position: relative;
+		    top: inherit;
+		    right: inherit;
+		}
+
+	.home_sobre_destaque {
+		padding: 30px 0 0 0;
+	}
+
+	.home_virtual_left {
+	    width: 100%;
+	    max-width: 100%;
+	    text-align: center;
+	}
+
+		.home_links_virtual {
+			justify-content: center;
+		}
+
+			.home_links_virtual a {
+				margin: 10px;
+			}
+
+	.home_virtual_right {
+	    width: 100%;
+	    padding: 30px 0 0 0;
+	}
+
+	.blog_slider {
+		padding: 40px 0;
+	}
+
+		.blog_slider .slick-disabled {
+			opacity: 1 !important;
+		}
+
+		.blog_slider .slick-prev {
+		    background: url(../../img/blog_prev.png) no-repeat center center / contain;
+		    width: 30px;
+		    height: 25px;
+		    margin: 0;
+		    top: 0;
+		    left: 15px;
+		    right: inherit;
+		    bottom: inherit;
+		    z-index: 10;
+		}
+
+		.blog_slider .slick-next {
+		    background: url(../../img/blog_next.png) no-repeat center center / contain;
+		    width: 30px;
+		    height: 25px;
+		    margin: 0;
+		    top: 0;
+		    left: 60px;
+		    right: inherit;
+		    bottom: inherit;
+		    z-index: 10;
+		}
+
+	/* para mim */
+	.content .mim_ingles_box_topo h2 {
+	    font-size: 40px;
+	    line-height: 20px;
+	}
+
+	.mim_ingles_box_baixo_in {
+	    padding: 20px 15px;
+	}
+
+	.quote_mim {
+		background-size: 30px auto;
+	    padding: 5px 0 0 55px;
+	    font-size: 16px;
+	    line-height: 26px;
+	}
+
+	.confira_topo_links a {
+	    padding: 15px 20px;
+	    font-size: 16px;
+	    line-height: 20px;
+	}
+
+	/* kids */
+	.tit_vertical {display: none;}
+
+	.content .mim_subpage_left h2 strong {
+	    font-size: 40px;
+	    line-height: 40px;
+	}
+
+	.subpage_bot_double .subpage_bot_box {
+	    width: calc(50% - 30px);
+	}
+
+		.subpage_bot_box .subtit {
+		    font-size: 12px;
+		    line-height: 16px;
+		}
+
+			.content .subpage_bot_box h2 {
+			    font-size: 40px;
+			    line-height: 44px;
+			}
+
+	.content .page_form_left h2 {
+	    font-size: 30px;
+	    line-height: 38px;
+	}
+
+	/* para empresas */
+	.parent_dif_box {
+		width: 50%;
+	}
+
+	.parent_meio_baixo_left {
+	    width: 100%;
+	    max-width: 350px;
+	    margin: 0 auto;
+	    text-align: center;
+	}
+
+	.parent_meio_baixo_right {
+		width: 100%;
+		padding: 20px 0 0 0;
+		font-size: 16px;
+		line-height: 30px;
+		text-align: center;
+	}
+
+		.parent_meio_baixo_right strong {
+			font-size: 20px;
+		}
+
+	/* sobre */
+	.sobre_porque_wrapper .content {
+	    padding: 130px 20px 60px;
+	}
+
+		.sobre_diferencial_box {
+		    width: calc(33.333% - 20px);
+		    margin: 10px 10px;
+		    padding: 20px 20px;
+		}
+
+	.porque_img {
+	    height: calc(130px + 180px);
+	}
+
+	.content .hist_baixo_box h3 {
+	    font-size: 60px;
+	    line-height: 60px;
+	}
+
+	.sobre_sabia_wrapper .content h3 {
+	    font-size: 20px;
+	    line-height: 30px;
+	}
+
+	.sabia_baixo_left {
+		width: 100%;
+		padding: 0 0 20px 0;
+	}
+
+	.sabia_baixo_right {
+		width: 100%;
+	}
+
+	.sobre_exame_box {
+	    width: calc(25% - 10px);
+	    margin: 5px;
+	}
+
+	/* contato */
+	.tab_contato_list ul li {
+	    width: calc(25% - 4px);
+	    margin: 0 2px;
+	}
+
+		.tab_contato_list ul li a {
+		    width: 100%;
+		    padding: 10px 10px;
+		    font-size: 11px;
+		    line-height: 15px;
+		    letter-spacing: 0;
+		}
+
+	.content .tab_contato_left_topo h2 {
+	    font-size: 30px;
+	    line-height: 34px;
+	}
+
+	/* footer */
+	.footer_topo_wrapper .content {
+	    padding: 20px 20px;
+	}
+
+		.footer_left {
+			width: 100%;
+			text-align: center;
+		}
+
+			.footer_box {
+				width: 25%;
+				padding: 20px;
+			}
+
+		.footer_right {
+		    width: 100%;
+		    padding: 20px 0;
+		}
+
+}

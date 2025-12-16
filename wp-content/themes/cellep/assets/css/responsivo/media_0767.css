@@ -1,0 +1,332 @@
+@media screen and (max-width: 767px) {
+
+	/* home */
+	.banner_slider {
+	    height: 330px !important;
+	}
+
+		.banner_slider .content {
+		    height: 100%;
+		    padding: 35px 40px;
+		}
+
+		.banners_repeater_wrapper .slick-prev,
+		.banners_repeater_wrapper .slick-next {
+		    width: 30px;
+		}
+
+		.banner_slider:after {
+			left: -200px;
+		}
+
+	.home_blocos_left,
+	.home_blocos_right {
+		width: 100%;
+	}
+
+		.home_blocos_left .home_blocos_box {
+			margin: 0 0 30px 0;
+		}
+
+	/* para mim */
+	.mim_ingles_box {
+	    width: calc(100% - 28px);
+	    margin: 0 14px 35px;
+	}
+
+	.confira_topo_links a {
+		font-size: 12px;
+		line-height: 16px;
+	}
+
+	.confira_baixo_left {
+		width: 100%;
+		max-width: 320px;
+		margin: 0 auto 20px;
+	}
+
+	.confira_baixo_box:nth-of-type(even) .confira_baixo_left {
+		order: 0;
+	}
+
+	.confira_baixo_right,
+	.confira_baixo_box:nth-of-type(even) .confira_baixo_right {
+		width: 100%;
+		text-align: center;
+	}
+
+	/* kids */
+	.mim_subpage_topo {
+	    padding: 30px 0 0 0;
+	}
+
+	.mim_subpage_left {
+		width: 100%;
+		text-align: center;
+	}
+
+	.mim_subpage_right {
+		width: 100%;
+		margin: 350px;
+		margin: 0 auto;
+		padding: 15px 0;
+	}
+
+	.subpage_bot:after {
+		display: none;
+	}
+
+	.subpage_bot_double .subpage_bot_box {
+		width: 100%;
+		padding: 0 0 25px 0;
+	}
+
+	.page_form_left {
+		width: 100%;
+		padding: 0 0 20px 0;
+	}
+
+		.content .page_form_left h2 {
+			text-align: center;
+		}
+
+	.page_form_right {
+		width: 100%;
+		text-align: center;
+	}
+
+		.form_control input, .form_control select, .form_control textarea {
+		    font-size: 14px;
+		    line-height: 18px;
+		}
+
+	/* adults */
+	.content .subpage_bot_modulos_box h3 {
+	    font-size: 16px;
+	    line-height: 20px;
+	}
+
+	/* mim espanhol */
+	.subpage_bot_box_secundario_left {
+		width: 100%;
+	}
+
+	.subpage_bot_box_secundario_right {
+	    width: 100%;
+	    padding: 0;
+	}
+
+	/* para empresas */
+	.content .parent_meio_topo h2 {
+	    font-size: 16px;
+	    line-height: 30px;
+	}
+
+		.content .parent_meio_topo h2 strong {
+		    font-size: 24px;
+		}
+
+	.geral_page_box {
+	    width: calc(100% - 30px);
+	}
+
+	/* sobre */
+	.sobre_porque_wrapper .content h2 {
+	    font-size: 30px;
+	    line-height: 34px;
+	}
+
+	.sobre_diferencial_box {
+	    width: calc(50% - 20px);
+	    margin: 10px 10px;
+	}
+
+	.desde_left {
+	    width: 100%;
+	    height: inherit;
+	    position: relative;
+	    top: inherit;
+	    left: inherit;
+	}
+
+		.content .desde_left h2 {
+		    margin: 0 0 30px 0;
+		    font-size: 16px;
+		    line-height: 20px;
+		    text-align: center;
+		    transform: rotate(0deg);
+		    position: relative;
+		    top: inherit;
+		    left: inherit;
+		}
+
+			.content .desde_left h2 strong {
+			    font-size: 50px;
+			    line-height: 50px;
+			}
+
+	.desde_right {
+		width: 100%;
+		text-align: center;
+	}
+
+	.hist_repeater .content h2 {
+	    font-size: 26px;
+	    line-height: 34px;
+	}
+
+		.hist_repeater .content h2 strong {
+			font-size: 30px;
+		}
+
+	.hist_topo_wrapper {
+	    margin: 60px 0 0 0;
+	}
+
+	.hist_baixo_slider {
+		width: 100%;
+		max-width: 100%;
+		text-align: center;
+	}
+
+		.hist_baixo_box {
+		    font-size: 16px;
+		    line-height: 26px;
+		}
+
+			.content .hist_baixo_box h3 {
+			    font-size: 40px;
+			    line-height: 40px;
+			}
+
+	.hist_baixo_next {
+		width: 100%;
+		padding: 20px 0 0 0;
+	}
+
+	.sobre_depoimentos .content h2 {
+	    font-size: 30px;
+	    line-height: 34px;
+	}
+
+	.depoimentos_slider_wrapper:before {
+	    width: 25px;
+	    height: 22px;
+	    top: 40px;
+	    left: 80px;
+	}
+
+	.depo_prev {
+	    width: 35px;
+	    height: 20px;
+	    margin: 0 auto;
+	    top: 0;
+	    left: 0;
+	    right: 60px;
+	}
+
+	.depo_next {
+	    width: 35px;
+	    height: 20px;
+	    margin: 0 auto;
+	    top: 0;
+	    left: 60px;
+	    right: 0;
+	}
+
+	.depoimentos_slider {
+		width: 100%;
+	}
+
+		.depoimentos_box {
+		    width: 100%;
+		    padding: 25px 25px 5px;
+		}
+
+	.sabia_icone {
+	    width: 100%;
+	    padding: 0 0 15px 0;
+	}
+
+	.sabia_info {
+		width: 100%;
+		text-align: center;
+	}
+
+		.content .sabia_info h4 {
+		    font-size: 18px;
+		    line-height: 22px;
+		}
+
+	.sobre_exame_box {
+	    width: calc(50% - 10px);
+	}
+
+	/* unidades */
+	.unidade_box_left {
+	    width: 100%;
+	    text-align: center;
+	}
+
+	.unidade_box_right {
+	    width: 100%;
+	    height: 250px;
+	    position: relative;
+	    top: inherit;
+	    right: inherit;
+	}
+
+	/* contato */
+	.central_left {
+	    width: 100%;
+	    padding: 0 0 30px 0;
+	}
+
+	.central_right {
+	    width: 100%;
+	    text-align: center;
+	}
+
+	.tab_contato_list ul li {
+	    width: 100%;
+	    margin: 3px 0;
+	}
+
+		.tab_contato_list ul li a {
+			border-radius: 7px;
+		}
+
+	.tab_contato_left {
+		width: 100%;
+	}
+
+		.tab_contato_left_topo {
+			width: 100%;
+			max-width: 100%;
+			padding: 0 0 20px 0;
+			text-align: center;
+		}
+
+		.tab_contato_left_baixo {
+			display: none;
+		}
+
+	.tab_contato_right {
+	    width: 100%;
+	    text-align: center;
+	}
+
+		.tab_contato_box {
+		    padding: 40px 0 30px;
+		}
+
+			.content .tab_contato_left_topo h2 {
+				margin: 0 0 20px 0;
+			}
+
+	/* footer */
+	.footer_box {
+		width: 50%;
+	}
+
+}

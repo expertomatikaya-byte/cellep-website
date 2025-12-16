@@ -1,0 +1,33 @@
+/*
+Theme Name: Cellep
+Theme URI: https://ninho.digital/
+Description: Tema criado exclusivamente para Cellep
+Author: Ninho Digital - Rafael Elias Alves Ribeiro
+Author URI: https://ninho.digital/
+Version: 1.0
+*/
+
+/* TIPOGRAFIA */
+@import 'assets/css/site/tipografia.css';
+
+/* RESET */
+@import 'assets/css/site/reset.css';
+
+/* CONTENT */
+@import 'assets/css/site/content.css';
+
+/* FORM */
+@import 'assets/css/site/form.css';
+
+/* MAIN */
+@import 'assets/css/site/main.css';
+
+/* ------------------------------------------------------------------------------- */
+/* Media Queries
+/* ------------------------------------------------------------------------------- */
+
+@import 'assets/css/responsivo/menu.css';
+@import 'assets/css/responsivo/media_1024.css';
+@import 'assets/css/responsivo/media_0767.css';
+@import 'assets/css/responsivo/media_0479.css';
+@import 'assets/css/responsivo/media_0374.css';
